@@ -19,10 +19,10 @@
     "bcrypt": "^6.0.0",
     "class-variance-authority": "^0.7.1",
     "lucide-react": "^0.555.0",
-    "next": "16.0.5",
+    "next": "16.0.11",
     "nodemailer": "^7.0.11",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "recharts": "^3.5.1",
     "tailwind-merge": "^3.4.0",
     "tailwindcss-animate": "^1.0.7",
@@ -34,7 +34,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.0.5",
+    "eslint-config-next": "16.0.11",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
